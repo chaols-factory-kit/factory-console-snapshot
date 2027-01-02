@@ -1,0 +1,1 @@
+{"machines":[{"key":"main","label":"主機","state":"ok","slots":5,"running":0,"last_seen":null,"stale":false,"cpu":null,"memory":null},{"key":"h0","label":"輔機","state":"lost","slots":0,"running":0,"last_seen":"2026-12-31T18:55:02.000Z","stale":false,"cpu":null,"memory":null}],"tasks":[]}
